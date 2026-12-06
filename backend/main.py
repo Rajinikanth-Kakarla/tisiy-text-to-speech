@@ -9,7 +9,7 @@ from fastapi.responses import StreamingResponse
 from gtts import gTTS
 from pydantic import BaseModel, Field
 
-app = FastAPI(title="Voxify Text-to-Speech API", version="1.0.0")
+app = FastAPI(title="Tisiy Text-to-Speech API", version="1.0.0")
 
 # For production, set ALLOWED_ORIGINS to your GitHub Pages URL.
 # Example: https://yourname.github.io
@@ -36,7 +36,7 @@ MAX_REQUESTS_PER_WINDOW = 8
 
 @app.get("/")
 def root():
-    return {"service": "Voxify TTS API", "status": "online"}
+    return {"service": "Tisiy TTS API", "status": "online"}
 
 @app.get("/health")
 def health():
@@ -65,7 +65,7 @@ def text_to_speech(payload: SpeechRequest, request: Request):
         return StreamingResponse(
             audio_buffer,
             media_type="audio/mpeg",
-            headers={"Content-Disposition": 'attachment; filename="voxify-speech.mp3"'}
+            headers={"Content-Disposition": 'attachment; filename="tisiy-speech.mp3"'}
         )
     except ValueError:
         raise HTTPException(status_code=400, detail="That language is not supported. Choose another language.")
