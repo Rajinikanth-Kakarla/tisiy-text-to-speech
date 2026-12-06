@@ -1,5 +1,5 @@
 // After deploying the Python API, paste its public URL here (without a trailing slash).
-const API_BASE = "https://YOUR-BACKEND-NAME.onrender.com";
+const API_BASE = "https://tisiy-text-to-speech.onrender.com/";
 
 const textInput = document.getElementById("textInput");
 const language = document.getElementById("language");
