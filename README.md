@@ -1,4 +1,4 @@
-# Voxify — Text to Speech
+# Tisiy — Text to Speech
 
 A text-to-speech website with a static frontend and Python API.
 
@@ -10,7 +10,7 @@ GitHub Pages serves static files only; it cannot run Python. The frontend calls 
 
 ## Deploy backend
 1. Sign in to Render and create a New → Blueprint service from this repository.
-2. Render detects `backend/render.yaml`. Deploy `voxify-tts-api`.
+2. Render detects `backend/render.yaml`. Deploy `tisiy-tts-api`.
 3. Copy the deployed service URL.
 4. Replace `https://YOUR-BACKEND-NAME.onrender.com` in `frontend/app.js` with that URL and commit the change.
 5. Set Render's `ALLOWED_ORIGINS` to your exact GitHub Pages origin for tighter CORS settings.
